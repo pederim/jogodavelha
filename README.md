@@ -25,19 +25,3 @@ Este app Flutter:
    - Package name: `com.gustavo.tictactoe_vertex` (ou altere e use o seu)
    - SHA-1: pegue com:
      `keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android`
-
-## 3) Configurar o app
-Abra `lib/config.dart` e defina:
-- `gcpProjectId` = ID do projeto (não é o nome)
-- `gcpLocation` = ex: us-central1
-- `vertexModel` = ex: gemini-1.5-flash
-
-## 4) Rodar
-```bash
-flutter pub get
-flutter run
-```
-
-## Observações
-- Para "qualquer pessoa" usar sem você autorizar no IAM, o correto é backend proxy.
-- Este app é ideal para demonstração/trabalho: você autoriza os emails no IAM do projeto.

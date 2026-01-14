@@ -1,0 +1,17 @@
+name: tictactoe_vertex
+description: Jogo da Velha Flutter com login Google (OAuth) e chamadas diretas ao Vertex AI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_sign_in: ^6.3.0
+  http: ^1.2.2
+  shared_preferences: ^2.2.3
+
+flutter:
+  uses-material-design: true
